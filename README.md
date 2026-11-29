@@ -10,7 +10,7 @@ scenario groups and statistics are as in the paper:
 - **extended**: the 12 synthetic scenarios at 1M instances per stream, seeds 1–3 = 108 runs per method.
 - **long**: MultiGen-Abrupt-1M, MultiGen-MixedDrift-1M and Real-Full, seeds 1–3 = 27 runs per method.
 
-Accuracy is mean prequential accuracy (%), averaged over the streams of a run and then over runs. *Trees* is the
+Accuracy is mean test-then-train accuracy (%), averaged over the streams of a run and then over runs. *Trees* is the
 time-averaged number of active trees, all streams together. *CPU* is process CPU time relative to Equal on the
 same base ensemble and data. *Better / worse* counts paired runs against Equal. p is the raw Wilcoxon
 signed-rank p on the (scenario, K) means, seeds averaged first; "<0.001" is a bound, not a rounded zero.
