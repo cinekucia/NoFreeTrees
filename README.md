@@ -81,7 +81,7 @@ its higher mean comes from Real-Full alone and is not significant.
 
 ![Accuracy against active trees in use](rose_budget.png)
 
-Figure S2 ([PDF](rose_budget.pdf)): accuracy against the active trees in use, one line per method through
+Figure S2 ([PDF](rose_budget.pdf)), Fig. 3 in the paper: accuracy against the active trees in use, one line per method through
 budgets of 50, 100 and 200 slots. Equal and Racing+ keep 0.8 B active trees.
 
 | Group (runs per point) | Method | 50 slots | 100 slots | 200 slots |
@@ -116,3 +116,20 @@ p on 21 means. Budget 100 is in Table 3 of the paper (all twelve extended scenar
 A sized forest stops growing with the budget: 32 trees at 50 slots and 38 at 200 and 400. From 200 to 400
 slots Equal gains 0.02 points and doubles its CPU time. Against Equal interpolated to the same number of trees,
 Sizing is ahead by 0.11 (50 slots), 0.33 (200) and 0.40 points (400), p < 0.001 each.
+
+## S4. What each stage adds at 100 slots (ARF)
+
+![Accuracy change and CPU time as sizing, racing and the three components are added](sizing_stages.png)
+
+Figure S4 ([PDF](sizing_stages.pdf)): accuracy change against Equal (left) and CPU time as a percentage of Equal's
+(right) as sizing, racing, and the three components are added in turn, at a shared budget of 100 slots. Each
+scenario group uses its own Equal baseline. The points are the Equal, Sizing, Sized Racing and Sized Racing+ rows
+of Table 3 in the paper:
+
+| Group | Sizing | Sized Racing | Sized Racing+ |
+|---|---|---|---|
+| 100k: accuracy change, CPU | −0.12, 60% | +0.14, 75% | +1.27, 83% |
+| extended: accuracy change, CPU | −0.14, 48% | +0.29, 55% | +0.87, 54% |
+| long: accuracy change, CPU | −0.40, 53% | +0.45, 61% | +1.46, 65% |
+
+Adding racing to sizing raises accuracy in all three groups and costs some of the CPU time sizing saved.
