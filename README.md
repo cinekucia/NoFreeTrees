@@ -23,7 +23,7 @@ Never compare accuracies across base ensembles: each is compared only with its o
 
 Online bagging: Poisson mean 1, all features at every split, ARF's ADWIN detectors. SRP: random patches of
 60% of the features per tree, Poisson mean 6, ADWIN warning 1e-4 and drift 1e-5. ARF columns repeat
-Table 3 of the paper.
+Table 2 of the paper.
 
 ### S1a. 100k scenarios (156 runs per method; p on 39 means)
 
@@ -104,7 +104,7 @@ With 50 slots, Sized Racing+ is more accurate than Equal with 200 slots in all t
 ## S3. Sizing alone across budgets, extended scenarios (ARF)
 
 Seven synthetic extended scenarios (H1, H2, E1, ST, STE, SI, SIE at 1M), K ∈ {2, 3, 4}, 63 runs per point;
-p on 21 means. Budget 100 is in Table 3 of the paper (all twelve extended scenarios).
+p on 21 means. Budget 100 is in Table 2 of the paper (all twelve extended scenarios).
 
 | Budget | Equal acc | trees | Sizing acc | trees | CPU | better / worse | p |
 |---|---|---|---|---|---|---|---|
@@ -124,7 +124,7 @@ Sizing is ahead by 0.11 (50 slots), 0.33 (200) and 0.40 points (400), p < 0.001 
 Figure S4 ([PDF](sizing_stages.pdf)): accuracy change against Equal (left) and CPU time as a percentage of Equal's
 (right) as sizing, racing, and the three components are added in turn, at a shared budget of 100 slots. Each
 scenario group uses its own Equal baseline. The points are the Equal, Sizing, Sized Racing and Sized Racing+ rows
-of Table 3 in the paper:
+of Table 2 in the paper:
 
 | Group | Sizing | Sized Racing | Sized Racing+ |
 |---|---|---|---|
